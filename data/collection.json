@@ -1,0 +1,15 @@
+{
+  "month": "Ноябрь",
+  "title": "Сбор на Умру",
+  "year": 2026,
+  "participantsLabel": "Участники",
+  "participants": 20,
+  "collectedLabel": "Сумма сбора",
+  "collected": 71621,
+  "goalLabel": "Целевая сумма",
+  "goal": 125000,
+  "collectedColor": "#00F8ED",
+  "progressBadgeColor": "#DDB36E",
+  "progressColor": "#00F8ED",
+  "textColor": "#F7EDDB"
+}

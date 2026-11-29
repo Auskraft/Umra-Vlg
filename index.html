@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Сбор на умру</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./site.js"></script>
+</head>
+<body>
+  <main class="collection" aria-labelledby="collection-title">
+    <picture class="backdrop" aria-hidden="true">
+      <source media="(max-width: 700px)" srcset="./assets/mecca-mobile.png">
+      <img src="./assets/mecca-desktop.png" alt="" fetchpriority="high">
+    </picture>
+
+    <header class="collection-heading">
+      <h1 id="collection-title">Сбор на умру</h1>
+      <p id="collection-period" class="collection-period" hidden></p>
+    </header>
+
+    <section class="collection-card" aria-label="Ход сбора">
+      <p id="collection-status" class="collection-status" role="status">Загружаем данные сбора…</p>
+
+      <div id="collection-details" hidden>
+        <p id="collected-label" class="collected-label"></p>
+        <p id="collected-value" class="collected-value"></p>
+
+        <div id="collection-progress" class="progress" role="progressbar"
+          aria-label="Прогресс сбора" aria-valuemin="0" aria-valuemax="100" hidden>
+          <div id="progress-track" class="progress-track" aria-hidden="true"></div>
+          <span id="progress-label" class="progress-label" aria-hidden="true"></span>
+        </div>
+
+        <dl class="collection-metrics">
+          <div class="metric metric-goal">
+            <dt id="goal-label"></dt>
+            <dd id="goal-value"></dd>
+          </div>
+          <div class="metric metric-participants">
+            <dt id="participants-label"></dt>
+            <dd id="participants-value"></dd>
+          </div>
+        </dl>
+      </div>
+
+      <noscript>Включите JavaScript, чтобы увидеть данные сбора.</noscript>
+    </section>
+  </main>
+</body>
+</html>

@@ -8,6 +8,8 @@
   "collected": 71621,
   "goalLabel": "Целевая сумма",
   "goal": 125000,
+  "remainingLabel": "Осталось собрать",
+  "remaining": 53379,
   "collectedColor": "#D59619",
   "progressBadgeColor": "#D59619",
   "progressColor": "#55A03C",

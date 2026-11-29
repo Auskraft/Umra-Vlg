@@ -174,9 +174,9 @@ function umraPagesGetSheet(book) {
 }
 
 function umraPagesReadData(sheet) {
-  const addresses = ['C1', 'B2', 'C2', 'D1', 'D2', 'E1', 'E2', 'F1', 'F2', 'B4', 'B5', 'B6', 'B7'];
+  const addresses = ['C1', 'B2', 'C2', 'D1', 'D2', 'E1', 'E2', 'F1', 'F2', 'G1', 'G2', 'B4', 'B5', 'B6', 'B7'];
   const ranges = sheet.getRangeList(addresses).getRanges();
-  const numericAddresses = new Set(['D2', 'E2', 'F2']);
+  const numericAddresses = new Set(['D2', 'E2', 'F2', 'G2']);
   const cells = Object.fromEntries(addresses.map((address, index) => {
     const range = ranges[index];
     return [address, numericAddresses.has(address) ? range.getValue() : range.getDisplayValue()];
@@ -219,6 +219,8 @@ function umraPagesReadData(sheet) {
     collected: number('E2'),
     goalLabel: text('F1'),
     goal: number('F2'),
+    remainingLabel: text('G1'),
+    remaining: number('G2'),
     collectedColor: color('B4', '#00F8ED'),
     progressBadgeColor: color('B5', '#DDB36E'),
     progressColor: color('B6', '#00F8ED'),

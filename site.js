@@ -70,6 +70,12 @@ function displayCollection(data) {
   element("collected-label").textContent = data.collectedLabel;
   element("goal-label").textContent = data.goalLabel;
   element("goal-value").textContent = amountFormat.format(data.goal);
+  const remainingLabel = typeof data.remainingLabel === "string" && data.remainingLabel.trim()
+    ? data.remainingLabel
+    : "Осталось собрать";
+  const remaining = Number.isFinite(data.remaining) ? data.remaining : Math.max(0, data.goal - data.collected);
+  element("remaining-label").textContent = remainingLabel;
+  element("remaining-value").textContent = amountFormat.format(remaining);
   element("participants-label").textContent = data.participantsLabel;
 
   const theme = document.documentElement.style;
